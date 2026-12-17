@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KULTURE99 — Define your own kulture</title>
+<meta name="description" content="KULTURE99 is a premium streetwear label from Ibadan, Nigeria. Shop hoodies, tees, cargos and limited drops.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--k:#080808;--r:#D71920;--w:#fff;--g:#1a1a1a;--s:#9a9a9a;--o:#f2f0ee;--d:'Anton','Impact',sans-serif;--b:'Work Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--k);color:var(--w);font:400 16px/1.55 var(--b)}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--r);outline-offset:2px}
+.ann{background:var(--r);text-align:center;font-size:13px;padding:7px 12px;font-weight:600}
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 5vw;background:rgba(8,8,8,.92);backdrop-filter:blur(8px);border-bottom:1px solid #222}
+.logo{font:26px var(--d);letter-spacing:.04em}.logo em{color:var(--r);font-style:normal}
+#menu{display:flex;gap:26px}#menu a{font-size:14px;color:#ccc}#menu a:hover{color:var(--w)}
+.ico{display:flex;gap:6px}.ico button{background:none;border:0;padding:8px 10px;cursor:pointer;font-size:14px}.ico span{background:var(--r);border-radius:9px;padding:0 6px;font-size:12px}
+#burger{display:none}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;min-height:82vh}
+.hero-in{padding:10vh 5vw;display:flex;flex-direction:column;justify-content:center;gap:24px}
+h1,h2{font-family:var(--d);font-weight:400;line-height:.95;text-transform:uppercase}
+h1{font-size:clamp(3.2rem,9vw,8rem)}h1 em{color:var(--r);font-style:normal}
+.hero-in p{color:#ccc;max-width:34ch;font-size:1.15rem}
+.hero-art{background:linear-gradient(160deg,#1c1c1c,#080808 55%),repeating-linear-gradient(90deg,transparent 0 60px,#111 60px 61px);position:relative;border-left:1px solid #222}
+.hero-art:after{content:"99";position:absolute;right:-2%;bottom:-6%;font:clamp(10rem,28vw,26rem)/1 var(--d);color:var(--r);opacity:.9}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--r);border:2px solid var(--r);padding:13px 26px;font-weight:600;cursor:pointer;text-transform:uppercase;font-size:13px;letter-spacing:.06em;transition:background .2s,color .2s}
+.btn:hover{background:var(--w);color:var(--k);border-color:var(--w)}.btn.ghost{background:none;border-color:#555}.btn.ghost:hover{border-color:var(--w);background:var(--w)}
+.btn.sm{padding:9px 14px;font-size:12px}.btn:disabled{opacity:.4;cursor:not-allowed}.btn.inv{background:var(--k);border-color:var(--k)}.btn.inv:hover{background:var(--w)}
+.lnk{background:none;border:0;color:var(--s);text-decoration:underline;cursor:pointer;font-size:13px}
+.sec{padding:9vh 5vw}.sec h2{font-size:clamp(2rem,5vw,3.6rem);margin-bottom:28px}.hd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.cols{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.col{grid-column:span 2;aspect-ratio:4/5;display:flex;align-items:flex-end;padding:22px;font:clamp(1.5rem,3vw,2.3rem) var(--d);text-transform:uppercase;cursor:pointer;border:0;text-align:left;color:var(--w);background:linear-gradient(to top,#000a,transparent 60%),var(--c);transition:transform .3s}
+.col:nth-child(n+4){grid-column:span 3;aspect-ratio:16/10}.col:hover{transform:translateY(-4px)}
+.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:26px}
+.bar input[type=search],.bar select{background:var(--g);border:1px solid #333;padding:10px 12px;min-width:150px}.bar label{font-size:14px;color:#ccc}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card h3{font-size:15px;font-weight:600;margin-top:12px}.pr{font-weight:600}.sz{color:var(--s);font-size:13px}
+.ph{aspect-ratio:3/4;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;cursor:pointer;background:linear-gradient(150deg,var(--a),#101010);font:1.7rem/1 var(--d);text-transform:uppercase;color:#fff9;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:10px;top:10px;background:var(--r);font:600 11px var(--b);padding:3px 8px}.tag.out{background:#fff;color:#000}
+.wl{position:absolute;right:8px;top:8px;background:#0008;border:0;border-radius:50%;width:34px;height:34px;cursor:pointer;color:#fff}.wl.on{color:var(--r)}
+.dots{display:flex;gap:6px;margin:6px 0 10px}.dots i{width:14px;height:14px;border-radius:50%;border:1px solid #666}
+.stmt{background:var(--o);color:var(--k);padding:14vh 5vw}.stmt h2{font-size:clamp(2.6rem,8vw,7rem);max-width:12ch}.stmt p{max-width:46ch;margin-top:26px;font-size:1.15rem}
+.promo{background:var(--r);padding:12vh 5vw;display:flex;flex-direction:column;gap:18px;align-items:flex-start}.promo h2{font-size:clamp(3rem,10vw,9rem)}.promo p{font-size:1.2rem}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:1px solid #222}.trust div{padding:40px 5vw 40px 5vw;border-right:1px solid #222}.trust h3{font-size:16px}.trust p{color:var(--s);font-size:14px}
+.news{padding:12vh 5vw;text-align:center}.news h2{font-size:clamp(2.2rem,6vw,4.5rem)}.news p{color:#ccc;margin:14px 0 26px}
+#nf{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}#nf input,.fm input,.fm select{background:var(--g);border:1px solid #333;padding:12px;min-width:260px}#nm{display:block;margin-top:12px;min-height:1.4em}
+footer{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;padding:60px 5vw 30px;border-top:1px solid #222;color:#ccc}footer p{margin-top:12px;max-width:34ch}footer h4{color:#fff;margin-bottom:10px}footer a:not(.logo){display:block;padding:3px 0;font-size:14px}footer a:hover{color:var(--r)}.cr{grid-column:1/-1;font-size:13px;color:var(--s);max-width:none}
+.ov{position:fixed;inset:0;background:#000a;z-index:30}
+#drawer{position:fixed;right:0;top:0;bottom:0;width:min(440px,100%);background:#0f0f0f;z-index:40;padding:24px;overflow:auto;border-left:1px solid #222;animation:in .25s}
+@keyframes in{from{transform:translateX(30px);opacity:0}}
+.it{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid #222;font-size:14px}.it .ph{aspect-ratio:1;font-size:.7rem;padding:2px;cursor:default}
+.qty button{background:var(--g);border:1px solid #333;width:30px;height:30px;cursor:pointer}.qty span{display:inline-block;min-width:28px;text-align:center}
+.sum div{display:flex;justify-content:space-between;padding:4px 0}.sum .t{font-weight:600;font-size:1.1rem;border-top:1px solid #333;margin-top:6px;padding-top:10px}
+.modal{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px}
+.mb{position:relative;background:#101010;border:1px solid #2a2a2a;max-width:860px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:24px;animation:in .25s}
+.mb.one{grid-template-columns:1fr;max-width:520px}.x{position:absolute;right:12px;top:8px;background:none;border:0;font-size:26px;cursor:pointer;z-index:2}
+.opt{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 16px}.opt button{background:none;border:1px solid #444;padding:8px 14px;cursor:pointer}.opt button.on{border-color:var(--r);background:var(--r)}
+.fm{display:grid;gap:10px}.fm input,.fm select{min-width:0;width:100%}.fm .e{color:#ff6b6b;font-size:12px;min-height:1em}.note{background:#1d1d1d;border-left:3px solid var(--r);padding:10px 12px;font-size:13px;color:#ddd}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,40px);background:#fff;color:#000;padding:11px 20px;font-weight:600;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:60}.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero-art{min-height:34vh;order:-1}.grid{grid-template-columns:repeat(2,1fr);gap:14px}.col,.col:nth-child(n+4){grid-column:span 6;aspect-ratio:16/9}.trust{grid-template-columns:1fr 1fr}footer{grid-template-columns:1fr 1fr}.mb{grid-template-columns:1fr}
+#burger{display:block}#menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--k);flex-direction:column;gap:0;padding:8px 5vw;border-bottom:1px solid #222}#menu.open{display:flex}#menu a{padding:14px 0;font-size:16px}.ico button{padding:10px 8px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+
+</style></head><body>
+<div class="ann">Free delivery in Ibadan on orders over ₦100,000 · New drop every month</div>
+<header class="nav"><a class="logo" href="#top">KULTURE<em>99</em></a>
+<nav id="menu" aria-label="Main"><a href="#top">Home</a><a href="#shop">Shop</a><a href="#new">New Arrivals</a><a href="#collections">Collections</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
+<div class="ico"><button id="sbtn" aria-label="Search">Search</button><button id="wbtn" aria-label="Wishlist">♥ <span id="wc">0</span></button><button id="cbtn" aria-label="Open bag">Bag <span id="cc">0</span></button><button id="burger" aria-label="Menu">☰</button></div></header>
+<main id="top">
+<section class="hero"><div class="hero-in"><h1>DEFINE YOUR<br>OWN <em>KULTURE.</em></h1><p>Not just fashion. An identity. A statement. A lifestyle.</p><div class="row"><a class="btn" href="#shop">Shop collection</a><a class="btn ghost" href="#about">Explore KULTURE99</a></div></div><div class="hero-art" role="img" aria-label="Campaign image placeholder — replace with campaign photograph"></div></section>
+<section id="collections" class="sec"><h2>Collections</h2><div class="cols" id="cols"></div></section>
+<section id="shop" class="sec"><h2>Best sellers</h2>
+<div class="bar"><input id="q" type="search" placeholder="Search products" aria-label="Search products"><select id="cat" aria-label="Category"></select><select id="sort" aria-label="Sort"><option value="">Featured</option><option value="a">Price: low to high</option><option value="d">Price: high to low</option></select><label><input type="checkbox" id="stk"> In stock only</label><label><input type="checkbox" id="wo"> Wishlist only</label></div>
+<div class="grid" id="grid"></div></section>
+<section id="about" class="stmt"><h2>MORE THAN WHAT YOU WEAR.</h2><p>KULTURE99 represents individuality, confidence and the freedom to express yourself. Every piece is an expression of identity. Every collection tells a story.</p></section>
+<section id="new" class="sec"><div class="hd"><h2>New arrivals</h2><a class="btn ghost" href="#shop" id="va">View all</a></div><div class="grid" id="newgrid"></div></section>
+<section class="promo"><h2>THE 99 DROP</h2><p>Limited run. Numbered pieces. Gone when they are gone.</p><button class="btn inv" id="pbtn">Shop limited edition</button></section>
+<section class="trust"><div><h3>Secure payments</h3><p>Pay by card or transfer through Paystack.</p></div><div><h3>Reliable delivery</h3><p>Tracked delivery across Nigeria.</p></div><div><h3>Quality assurance</h3><p>Heavyweight fabrics, checked before dispatch.</p></div><div><h3>Customer support</h3><p>Real people on WhatsApp and email.</p></div></section>
+<section class="news"><h2>STAY IN THE KULTURE.</h2><p>New collections, exclusive drops and promotions, straight to your inbox.</p><form id="nf" novalidate><input id="ne" type="email" placeholder="Email address" aria-label="Email address" required><button class="btn">Subscribe</button></form><small id="nm" role="status"></small></section>
+</main>
+<footer id="contact"><div><a class="logo" href="#top">KULTURE<em>99</em></a><p>Premium streetwear from Ibadan, Oyo State, Nigeria. Built around identity, confidence and culture.</p></div>
+<div><h4>Navigate</h4><a href="#shop">Shop</a><a href="#new">New arrivals</a><a href="#collections">Collections</a><a href="#about">About us</a></div>
+<div><h4>Support</h4><a href="mailto:hello@kulture99.com">hello@kulture99.com</a><a href="#" data-doc="Shipping and returns">Shipping and returns</a><a href="#" data-doc="Privacy policy">Privacy policy</a><a href="#" data-doc="Terms and conditions">Terms and conditions</a></div>
+<div><h4>Follow</h4><a href="https://instagram.com/kulture99" target="_blank" rel="noopener">Instagram</a><a href="https://tiktok.com/@kulture99" target="_blank" rel="noopener">TikTok</a></div>
+<p class="cr">© 2026 KULTURE99. All rights reserved.</p></footer>
+<div class="ov" id="ov" hidden></div>
+<aside id="drawer" aria-label="Shopping bag" hidden></aside>
+<div class="modal" id="modal" role="dialog" aria-modal="true" hidden></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+/* KULTURE99 storefront — front-end only. Set PAYSTACK_KEY and VERIFY_URL once your backend exists. */
+const CFG={PAYSTACK_KEY:"",VERIFY_URL:"",SHIP:3500};
+const CL={Black:"#0b0b0b",Red:"#D71920",White:"#f5f5f5",Grey:"#777",Olive:"#4b5320"};
+const SZ=["S","M","L","XL"];
+/* img: put a photo path here, e.g. "images/hoodie.jpg" */
+const P=[
+{id:1,n:"Kulture Heavyweight Hoodie",p:45000,t:["Streetwear","Men"],s:SZ,col:["Black","Red"],st:12,new:1,h:"#3a1114",img:""},
+{id:2,n:"99 Oversized Tee",p:22000,t:["Streetwear","Men","Women"],s:SZ,col:["Black","White"],st:30,h:"#2a2a2a",img:""},
+{id:3,n:"Utility Cargo Pants",p:38500,t:["Streetwear","Men"],s:["30","32","34","36"],col:["Black","Olive"],st:8,h:"#262a1c",img:""},
+{id:4,n:"Culture Crop Jacket",p:52000,t:["Women"],s:["S","M","L"],col:["Black","Red"],st:5,new:1,h:"#4a0d10",img:""},
+{id:5,n:"Signal Track Set",p:68000,t:["Limited Edition","Streetwear"],s:SZ,col:["Black","Red"],st:3,new:1,h:"#5a1015",img:""},
+{id:6,n:"Ibadan Rib Tank",p:15500,t:["Women"],s:["S","M","L"],col:["White","Black"],st:20,h:"#303030",img:""},
+{id:7,n:"No.99 Varsity Jacket",p:89000,t:["Limited Edition","Men"],s:SZ,col:["Black","Red"],st:0,h:"#1c1c1c",img:""},
+{id:8,n:"Street Wide-Leg Denim",p:41000,t:["Women","Streetwear"],s:["S","M","L"],col:["Black","Grey"],st:14,new:1,h:"#222b36",img:""}];
+const CATS=["New Arrivals","Streetwear","Men","Women","Limited Edition"];
+const $=s=>document.querySelector(s),naira=n=>"₦"+n.toLocaleString("en-NG");
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let cart=ld("k99c",[]),wish=ld("k99w",[]),cur=null;
+const tags=p=>[...p.t,...(p.new?["New Arrivals"]:[])],byId=id=>P.find(p=>p.id==id);
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),2200)}
+function ph(p){return `<div class="ph" style="--a:${p.h}">${p.img?`<img src="${p.img}" alt="${p.n}" loading="lazy">`:`<span>${p.n.split(" ").slice(0,2).join(" ")}</span>`}</div>`}
+function card(p){const w=wish.includes(p.id);return `<article class="card"><div class="ph-w" style="position:relative">${ph(p).replace('class="ph"',`class="ph" onclick="qv(${p.id})"`)}${p.new?'<b class="tag">NEW</b>':''}${p.st?'':'<b class="tag out">SOLD OUT</b>'}<button class="wl ${w?"on":""}" aria-label="${w?"Remove from":"Add to"} wishlist" onclick="tw(${p.id})">♥</button></div><h3>${p.n}</h3><p class="pr">${naira(p.p)}</p><p class="sz">${p.s.join(" · ")}</p><div class="dots">${p.col.map(c=>`<i title="${c}" style="background:${CL[c]}"></i>`).join("")}</div><div class="row"><button class="btn sm" ${p.st?"":"disabled"} onclick="qv(${p.id})">${p.st?"Add to cart":"Sold out"}</button><button class="lnk" onclick="qv(${p.id})">Quick view</button></div></article>`}
+function render(){
+ const q=$("#q").value.trim().toLowerCase(),c=$("#cat").value,s=$("#sort").value;
+ let l=P.filter(p=>(!q||p.n.toLowerCase().includes(q)||tags(p).join(" ").toLowerCase().includes(q))&&(!c||tags(p).includes(c))&&(!$("#stk").checked||p.st>0)&&(!$("#wo").checked||wish.includes(p.id)));
+ if(s)l=[...l].sort((a,b)=>s=="a"?a.p-b.p:b.p-a.p);
+ $("#grid").innerHTML=l.length?l.map(card).join(""):'<p>No products match. Clear a filter or try another search.</p>';
+ $("#newgrid").innerHTML=P.filter(p=>p.new).map(card).join("");
+ $("#wc").textContent=wish.length;$("#cc").textContent=cart.reduce((a,i)=>a+i.q,0)}
+function tw(id){wish=wish.includes(id)?wish.filter(x=>x!=id):[...wish,id];sv("k99w",wish);render()}
+function open(el){el.hidden=false;$("#ov").hidden=false;document.body.style.overflow="hidden"}
+function closeAll(){["#drawer","#modal","#ov"].forEach(s=>$(s).hidden=true);document.body.style.overflow=""}
+function qv(id){const p=byId(id);cur={id,size:null,color:p.col[0],q:1};drawQV()}
+function drawQV(){const p=byId(cur.id),m=$("#modal");
+ m.innerHTML=`<div class="mb"><button class="x" aria-label="Close" onclick="closeAll()">×</button>${ph(p)}<div><h2 style="font-size:2rem">${p.n}</h2><p class="pr" style="font-size:1.3rem;margin:6px 0">${naira(p.p)}</p><p class="sz">${p.st?`${p.st} in stock`:"Sold out"}</p><h4>Size</h4><div class="opt">${p.s.map(z=>`<button class="${cur.size==z?"on":""}" onclick="cur.size='${z}';drawQV()">${z}</button>`).join("")}</div><h4>Colour: ${cur.color}</h4><div class="opt">${p.col.map(c=>`<button class="${cur.color==c?"on":""}" onclick="cur.color='${c}';drawQV()">${c}</button>`).join("")}</div><h4>Quantity</h4><div class="qty opt"><button onclick="cur.q=Math.max(1,cur.q-1);drawQV()">−</button><span>${cur.q}</span><button onclick="cur.q=Math.min(${p.st||1},cur.q+1);drawQV()">+</button></div><button class="btn" ${p.st?"":"disabled"} onclick="add()">Add to cart</button></div></div>`;
+ open(m);$("#ov").hidden=false}
+function add(){const p=byId(cur.id);if(!cur.size)return toast("Select a size first");
+ const i=cart.find(x=>x.id==cur.id&&x.size==cur.size&&x.color==cur.color);
+ if(i)i.q=Math.min(p.st,i.q+cur.q);else cart.push({...cur});
+ sv("k99c",cart);render();closeAll();toast("Added to your bag");drawCart()}
+const sub=()=>cart.reduce((a,i)=>a+byId(i.id).p*i.q,0);
+function drawCart(){const d=$("#drawer");
+ d.innerHTML=`<button class="x" aria-label="Close bag" onclick="closeAll()">×</button><h2 style="font-size:2rem;margin-bottom:12px">Your bag</h2>`+(cart.length?cart.map((i,n)=>{const p=byId(i.id);return `<div class="it">${ph(p)}<div><b>${p.n}</b><br><span class="sz">${i.size} · ${i.color}</span><div class="qty"><button aria-label="Less" onclick="cq(${n},-1)">−</button><span>${i.q}</span><button aria-label="More" onclick="cq(${n},1)">+</button></div></div><div style="text-align:right">${naira(p.p*i.q)}<br><button class="lnk" onclick="cr(${n})">Remove</button></div></div>`}).join("")+`<div class="sum" style="margin:18px 0"><div><span>Subtotal</span><span>${naira(sub())}</span></div><div><span>Shipping</span><span>${naira(CFG.SHIP)}</span></div><div class="t"><span>Total</span><span>${naira(sub()+CFG.SHIP)}</span></div></div><button class="btn" style="width:100%" onclick="checkout()">Checkout</button>`:`<p>Your bag is empty. <a class="lnk" href="#shop" onclick="closeAll()">Browse the shop</a></p>`);
+ open(d)}
+function cq(n,d){const i=cart[n];i.q=Math.max(1,Math.min(byId(i.id).st,i.q+d));sv("k99c",cart);render();drawCart()}
+function cr(n){cart.splice(n,1);sv("k99c",cart);render();drawCart()}
+function checkout(){const m=$("#modal"),t=sub()+CFG.SHIP;
+ m.innerHTML=`<form class="mb one fm" id="cf" novalidate><button type="button" class="x" aria-label="Close" onclick="closeAll()">×</button><h2 style="font-size:2rem">Checkout</h2>
+ ${[["name","Full name","text"],["email","Email address","email"],["phone","Phone number","tel"],["addr","Delivery address","text"],["state","State","text"],["city","City","text"]].map(([k,l,t])=>`<label>${l}<input name="${k}" type="${t}" required${k=="state"?' value="Oyo"':""}${k=="city"?' value="Ibadan"':""}><span class="e" data-e="${k}"></span></label>`).join("")}
+ <div class="sum"><div><span>Subtotal</span><span>${naira(sub())}</span></div><div><span>Shipping</span><span>${naira(CFG.SHIP)}</span></div><div class="t"><span>Total</span><span>${naira(t)}</span></div></div>
+ ${CFG.PAYSTACK_KEY&&CFG.VERIFY_URL?"":'<p class="note">Payments are not connected yet. Add your Paystack public key and a server verification URL in script.js. Orders are never marked as paid in the browser.</p>'}
+ <button class="btn" ${CFG.PAYSTACK_KEY&&CFG.VERIFY_URL?"":"disabled"}>Pay ${naira(t)}</button></form>`;
+ open(m);$("#drawer").hidden=true;$("#cf").onsubmit=pay}
+function pay(e){e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),er={};
+ if(f.name.trim().length<3)er.name="Enter your full name";
+ if(!/^\S+@\S+\.\S+$/.test(f.email))er.email="Enter a valid email address";
+ if(!/^(\+234|0)\d{10}$/.test(f.phone.replace(/\s/g,"")))er.phone="Use a Nigerian number, e.g. 0803 000 0000";
+ ["addr","state","city"].forEach(k=>{if(f[k].trim().length<2)er[k]="Required"});
+ document.querySelectorAll("[data-e]").forEach(s=>s.textContent=er[s.dataset.e]||"");
+ if(Object.keys(er).length)return;
+ const ref="K99-"+Date.now(),total=(sub()+CFG.SHIP);
+ const go=()=>PaystackPop.setup({key:CFG.PAYSTACK_KEY,email:f.email,amount:total*100,currency:"NGN",ref,
+  callback:r=>fetch(CFG.VERIFY_URL+"?reference="+encodeURIComponent(r.reference)).then(x=>x.json()).then(v=>{if(v.paid){cart=[];sv("k99c",cart);render();$("#modal").innerHTML=`<div class="mb one"><button class="x" onclick="closeAll()">×</button><h2>Order confirmed</h2><p>Thank you, ${f.name}. Reference ${r.reference}. A receipt is on its way to ${f.email}.</p></div>`}else toast("Payment could not be verified")}).catch(()=>toast("Verification failed. Contact support with ref "+r.reference)),onClose:()=>toast("Payment window closed")}).openIframe();
+ if(window.PaystackPop)go();else{const s=document.createElement("script");s.src="https://js.paystack.co/v1/inline.js";s.onload=go;document.head.appendChild(s)}}
+$("#cols").innerHTML=CATS.map((c,i)=>`<button class="col" style="--c:${["#3a1114","#222","#1b1f27","#3b1a22","#4a0d10"][i]}" onclick="$('#cat').value='${c}';render();location.hash='shop'">${c}</button>`).join("");
+$("#cat").innerHTML='<option value="">All categories</option>'+CATS.map(c=>`<option>${c}</option>`).join("");
+["#q","#cat","#sort","#stk","#wo"].forEach(s=>$(s).addEventListener("input",render));
+$("#cbtn").onclick=drawCart;$("#ov").onclick=closeAll;document.addEventListener("keydown",e=>e.key=="Escape"&&closeAll());
+$("#sbtn").onclick=()=>{location.hash="shop";setTimeout(()=>$("#q").focus(),400)};
+$("#wbtn").onclick=()=>{$("#wo").checked=true;render();location.hash="shop"};
+$("#pbtn").onclick=()=>{$("#cat").value="Limited Edition";render();location.hash="shop"};
+$("#va").onclick=()=>{$("#cat").value="New Arrivals";render()};
+$("#burger").onclick=()=>$("#menu").classList.toggle("open");$("#menu").onclick=()=>$("#menu").classList.remove("open");
+$("#nf").onsubmit=e=>{e.preventDefault();const v=$("#ne").value.trim(),m=$("#nm");
+ if(!/^\S+@\S+\.\S+$/.test(v)){m.textContent="Enter a valid email address.";return}
+ const l=ld("k99n",[]);if(!l.includes(v))l.push(v);sv("k99n",l);m.textContent="You are in. Watch your inbox for the next drop.";e.target.reset()};
+document.querySelectorAll("[data-doc]").forEach(a=>a.onclick=e=>{e.preventDefault();$("#modal").innerHTML=`<div class="mb one"><button class="x" aria-label="Close" onclick="closeAll()">×</button><h2 style="font-size:2rem">${a.dataset.doc}</h2><p>Replace this text with your ${a.dataset.doc.toLowerCase()} before launch.</p></div>`;open($("#modal"))});
+render();
+
+</script></body></html>
