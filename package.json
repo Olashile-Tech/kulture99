@@ -1,0 +1,7 @@
+{
+  "name": "kulture99",
+  "private": true,
+  "devDependencies": {
+    "cypress": "16.6.0"
+  }
+}
