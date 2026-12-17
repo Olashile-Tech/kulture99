@@ -1,0 +1,9 @@
+[build]
+  base = "/"
+  command = "mkdir -p dist && cp kulture99.html dist/kulture99.html && cp kulture99.html dist/index.html"
+  publish = "dist"
+
+[[plugins]]
+  package = "netlify-plugin-cypress"
+  [plugins.inputs]
+    enable = false
